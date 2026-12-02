@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-11-29 14:45 UTC
+Last updated: 2026-12-02 00:43 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -9,7 +9,7 @@ This page surfaces pending contributions, draft content, and items needing edito
 | Metric | Count |
 |--------|-------|
 | Open PRs awaiting review | 1 |
-| AI-generated PRs | 1 |
+| AI-generated PRs | 0 |
 | Stale PRs (>7 days no activity) | 0 |
 | Draft content items | 411 |
 | Items needing sources | 0 |
@@ -19,7 +19,7 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | # | Title | Author | Areas | Age | Flags |
 |---|-------|--------|-------|-----|-------|
-| [#169](https://github.com/itsmeront/open-internet-reference/pull/169) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 2d | 🤖 AI 👀 Review |
+| [#170](https://github.com/itsmeront/open-internet-reference/pull/170) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 1d | — |
 
 ## Draft Content Needing Attention
 
