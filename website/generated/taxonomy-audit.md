@@ -1,6 +1,6 @@
 # Taxonomy Audit Report
 
-Last updated: 2026-11-29 14:45 UTC
+Last updated: 2026-12-02 00:43 UTC
 
 This report analyzes tag usage, identifies gaps, and surfaces potential duplicates.
 
