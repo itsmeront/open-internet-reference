@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-12-05 14:54 UTC
+Last updated: 2026-12-07 17:54 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -19,7 +19,7 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | # | Title | Author | Areas | Age | Flags |
 |---|-------|--------|-------|-----|-------|
-| [#171](https://github.com/itsmeront/open-internet-reference/pull/171) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 2d | — |
+| [#172](https://github.com/itsmeront/open-internet-reference/pull/172) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 1d | — |
 
 ## Draft Content Needing Attention
 
