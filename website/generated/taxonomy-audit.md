@@ -1,6 +1,6 @@
 # Taxonomy Audit Report
 
-Last updated: 2026-12-09 19:41 UTC
+Last updated: 2026-12-10 21:38 UTC
 
 This report analyzes tag usage, identifies gaps, and surfaces potential duplicates.
 
@@ -45,39 +45,39 @@ This report analyzes tag usage, identifies gaps, and surfaces potential duplicat
 | `speech-and-code` | 21 | ✓ |
 | `age-verification` | 21 | ✓ |
 | `historical-event` | 20 | ✓ |
-| `sanctions` | 19 | ✓ |
 | `civil-society` | 19 | ✓ |
+| `sanctions` | 19 | ✓ |
 | `statute` | 18 | ✓ |
 | `peer-to-peer-networking` | 17 | ✓ |
 | `secure-messaging` | 15 | ✓ |
 | `open-source-risk` | 14 | ✓ |
 | `case-law` | 12 | ⚠️ undeclared |
-| `safe-harbor` | 10 | ✓ |
 | `researcher` | 10 | ✓ |
+| `safe-harbor` | 10 | ✓ |
 | `technology` | 9 | ✓ |
 | `developer-rights` | 8 | ✓ |
 | `encryption-law` | 7 | ✓ |
-| `border-search` | 7 | ⚠️ undeclared |
 | `network-protocols` | 7 | ✓ |
+| `border-search` | 7 | ⚠️ undeclared |
 | `export-control` | 6 | ✓ |
 | `tornado-cash` | 6 | ✓ |
-| `constitutional-law` | 5 | ✓ |
 | `distributed-systems` | 5 | ✓ |
-| `technology-law` | 4 | ⚠️ undeclared |
+| `constitutional-law` | 5 | ✓ |
 | `content-moderation` | 4 | ✓ |
-| `privacy-preserving-systems` | 3 | ✓ |
+| `technology-law` | 4 | ⚠️ undeclared |
 | `civil-liberties` | 3 | ⚠️ undeclared |
 | `technical` | 3 | ⚠️ undeclared |
+| `privacy-preserving-systems` | 3 | ✓ |
 | `imported-source` | 3 | ⚠️ undeclared |
 | `project-governance` | 3 | ⚠️ undeclared |
-| `academic-paper` | 3 | ⚠️ undeclared |
 | `technical-standard` | 3 | ⚠️ undeclared |
+| `academic-paper` | 3 | ⚠️ undeclared |
 | `distributed-hash-tables` | 2 | ✓ |
 | `software-distribution` | 1 | ✓ |
 | `example-tag` | 1 | ⚠️ undeclared |
+| `commentary` | 1 | ⚠️ undeclared |
 | `academic` | 1 | ⚠️ undeclared |
 | `onion-routing` | 1 | ⚠️ undeclared |
-| `commentary` | 1 | ⚠️ undeclared |
 
 ## Orphan Tags
 
@@ -107,18 +107,18 @@ These tags are used in content but not listed in `TAXONOMY.md`:
 |-----|---------|
 | `academic` | `bibliography/academic/SRC-TOR-DESIGN-PAPER.md` |
 | `academic-paper` | `bibliography/academic/SRC-CLARKE-FREENET-PAPER-2001.md`, `bibliography/academic/SRC-CLARKE-DDISRS-1999.md`, `bibliography/academic/SRC-KADEMLIA-PAPER.md` |
-| `border-search` | `knowledge/legal/STAT-18-USC-2232.md`, `knowledge/legal/CASE-US-V-TUNICK.md`, `knowledge/legal/TOPIC-DEVICE-SEARCH.md` +4 more |
-| `case-law` | `bibliography/legal/SRC-VAN-BUREN-LII.md`, `bibliography/legal/SRC-PACKINGHAM-GOVINFO.md`, `bibliography/legal/SRC-RENO-V-ACLU-JUSTIA.md` +9 more |
-| `civil-liberties` | `knowledge/organizations/ORG-ACLU.md`, `bibliography/organizations/SRC-ACLU-CONTACT.md`, `bibliography/organizations/SRC-ACLU-HISTORY.md` |
+| `border-search` | `knowledge/technical/TECH-GRAPHENEOS.md`, `knowledge/legal/STAT-18-USC-2232.md`, `knowledge/legal/TOPIC-DEVICE-SEARCH.md` +4 more |
+| `case-law` | `bibliography/legal/SRC-VAN-BUREN-GOVINFO.md`, `bibliography/legal/SRC-CHATRIE-LII.md`, `bibliography/legal/SRC-PERFECT10-V-CCBILL-JUSTIA.md` +9 more |
+| `civil-liberties` | `knowledge/organizations/ORG-ACLU.md`, `bibliography/organizations/SRC-ACLU-HISTORY.md`, `bibliography/organizations/SRC-ACLU-CONTACT.md` |
 | `commentary` | `bibliography/legal/SRC-HILL-MARLOW-REVERSE-WARRANTS-2026.md` |
 | `example-tag` | `knowledge/_templates/knowledge-page.md` |
-| `imported-source` | `bibliography/imported/SRC-OIR-BOOTSTRAP-PROMPT.md`, `bibliography/imported/SRC-OIR-PROJECT-CHARTER-DOCX.md`, `bibliography/imported/SRC-OIR-ROADMAP-DOCX.md` |
+| `imported-source` | `bibliography/imported/SRC-OIR-PROJECT-CHARTER-DOCX.md`, `bibliography/imported/SRC-OIR-BOOTSTRAP-PROMPT.md`, `bibliography/imported/SRC-OIR-ROADMAP-DOCX.md` |
 | `onion-routing` | `bibliography/academic/SRC-TOR-DESIGN-PAPER.md` |
-| `outreach` | `knowledge/organizations/ORG-EFF.md`, `knowledge/organizations/ORG-SFLC.md`, `knowledge/organizations/ORG-COOLEY.md` +53 more |
-| `person` | `knowledge/people/PERSON-STUART-RUSSELL.md`, `knowledge/people/PERSON-JOSH-HAWLEY.md`, `knowledge/people/PERSON-MIKE-LEE.md` +119 more |
-| `project-governance` | `bibliography/imported/SRC-OIR-BOOTSTRAP-PROMPT.md`, `bibliography/imported/SRC-OIR-PROJECT-CHARTER-DOCX.md`, `bibliography/imported/SRC-OIR-ROADMAP-DOCX.md` |
+| `outreach` | `knowledge/organizations/ORG-KNIGHT-FIRST-AMENDMENT.md`, `knowledge/organizations/ORG-RCFP.md`, `knowledge/organizations/ORG-WILSON-SONSINI.md` +53 more |
+| `person` | `knowledge/people/PERSON-GARY-MARCUS.md`, `knowledge/people/PERSON-RAND-PAUL.md`, `knowledge/people/PERSON-PHIL-ZIMMERMANN.md` +119 more |
+| `project-governance` | `bibliography/imported/SRC-OIR-PROJECT-CHARTER-DOCX.md`, `bibliography/imported/SRC-OIR-BOOTSTRAP-PROMPT.md`, `bibliography/imported/SRC-OIR-ROADMAP-DOCX.md` |
 | `technical` | `knowledge/technical/TOPIC-ONION-ROUTING.md`, `bibliography/technical/SRC-SIGNAL-DOUBLE-RATCHET.md`, `bibliography/technical/SRC-SIGNAL-X3DH.md` |
-| `technical-standard` | `bibliography/technical/SRC-RFC-1034.md`, `bibliography/technical/SRC-RFC-8446.md`, `bibliography/technical/SRC-RFC-9293.md` |
-| `technology-law` | `knowledge/legal/CASE-VAN-BUREN-V-US.md`, `knowledge/legal/TOPIC-COMPUTER-FRAUD.md`, `bibliography/legal/SRC-VAN-BUREN-LII.md` +1 more |
+| `technical-standard` | `bibliography/technical/SRC-RFC-8446.md`, `bibliography/technical/SRC-RFC-9293.md`, `bibliography/technical/SRC-RFC-1034.md` |
+| `technology-law` | `knowledge/legal/TOPIC-COMPUTER-FRAUD.md`, `knowledge/legal/CASE-VAN-BUREN-V-US.md`, `bibliography/legal/SRC-VAN-BUREN-GOVINFO.md` +1 more |
 
 **Action:** Add these to TAXONOMY.md or replace with existing tags.
