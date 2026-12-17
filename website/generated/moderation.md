@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-12-12 21:16 UTC
+Last updated: 2026-12-17 12:05 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -13,13 +13,13 @@ This page surfaces pending contributions, draft content, and items needing edito
 | Stale PRs (>7 days no activity) | 0 |
 | Draft content items | 411 |
 | Items needing sources | 0 |
-| Stale verifications (>6 months) | 0 |
+| Stale verifications (>6 months) | 12 |
 
 ## Pull Requests Pending Review
 
 | # | Title | Author | Areas | Age | Flags |
 |---|-------|--------|-------|-----|-------|
-| [#175](https://github.com/itsmeront/open-internet-reference/pull/175) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 0d | — |
+| [#176](https://github.com/itsmeront/open-internet-reference/pull/176) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 3d | — |
 
 ## Draft Content Needing Attention
 
@@ -27,26 +27,26 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | ID | Title | Path |
 |---|-------|------|
-| `ORG-KNIGHT-FIRST-AMENDMENT` | Knight First Amendment Institute | `knowledge/organizations/ORG-KNIGHT-FIRST-AMENDMENT.md` |
-| `ORG-SENATE-AI-WORKING-GROUP` | Bipartisan Senate AI Working Group | `knowledge/organizations/ORG-SENATE-AI-WORKING-GROUP.md` |
-| `ORG-RCFP` | Reporters Committee for Freedom of the P | `knowledge/organizations/ORG-RCFP.md` |
-| `ORG-HOUSE-AI-TASK-FORCE` | House Bipartisan Task Force on Artificia | `knowledge/organizations/ORG-HOUSE-AI-TASK-FORCE.md` |
-| `ORG-WILSON-SONSINI` | Wilson Sonsini Goodrich & Rosati | `knowledge/organizations/ORG-WILSON-SONSINI.md` |
-| `ORG-SIGNAL` | Signal | `knowledge/organizations/ORG-SIGNAL.md` |
-| `ORG-ACLU` | American Civil Liberties Union | `knowledge/organizations/ORG-ACLU.md` |
-| `ORG-OSI` | Open Source Initiative | `knowledge/organizations/ORG-OSI.md` |
-| `ORG-TELEGRAM` | Telegram | `knowledge/organizations/ORG-TELEGRAM.md` |
-| `ORG-EFF` | Electronic Frontier Foundation | `knowledge/organizations/ORG-EFF.md` |
-| `ORG-SFLC` | Software Freedom Law Center | `knowledge/organizations/ORG-SFLC.md` |
-| `ORG-FENWICK` | Fenwick & West | `knowledge/organizations/ORG-FENWICK.md` |
-| `ORG-INSTITUTE-FOR-JUSTICE` | Institute for Justice | `knowledge/organizations/ORG-INSTITUTE-FOR-JUSTICE.md` |
-| `ORG-CONGRESSIONAL-AI-CAUCUS` | Congressional Artificial Intelligence Ca | `knowledge/organizations/ORG-CONGRESSIONAL-AI-CAUCUS.md` |
-| `ORG-EPIC` | Electronic Privacy Information Center | `knowledge/organizations/ORG-EPIC.md` |
-| `ORG-COMMITTEE-FOR-THE-FIRST-AMENDMENT` | Committee for the First Amendment | `knowledge/organizations/ORG-COMMITTEE-FOR-THE-FIRST-AMENDMENT.md` |
-| `ORG-SENATE-AI-CAUCUS` | Senate Artificial Intelligence Caucus | `knowledge/organizations/ORG-SENATE-AI-CAUCUS.md` |
-| `ORG-SOFTWARE-FREEDOM-CONSERVANCY` | Software Freedom Conservancy | `knowledge/organizations/ORG-SOFTWARE-FREEDOM-CONSERVANCY.md` |
-| `ORG-PUBLIC-KNOWLEDGE` | Public Knowledge | `knowledge/organizations/ORG-PUBLIC-KNOWLEDGE.md` |
-| `ORG-COOLEY` | Cooley | `knowledge/organizations/ORG-COOLEY.md` |
+| `CASE-JUNGER-V-DALEY` | Junger v. Daley | `knowledge/legal/CASE-JUNGER-V-DALEY.md` |
+| `CASE-RAINE-V-OPENAI` | Raine v. OpenAI, Inc. | `knowledge/legal/CASE-RAINE-V-OPENAI.md` |
+| `CASE-NL-V-PERTSEV` | Netherlands v. Pertsev (Tornado Cash) | `knowledge/legal/CASE-NL-V-PERTSEV.md` |
+| `CASE-SPYDER-V-MEMENTUM` | Spyder Games LLC v. Mementum Lab | `knowledge/legal/CASE-SPYDER-V-MEMENTUM.md` |
+| `CASE-IN-RE-CHATGPT-PRODUCT-LIABILITY` | In re ChatGPT Product Liability Cases | `knowledge/legal/CASE-IN-RE-CHATGPT-PRODUCT-LIABILITY.md` |
+| `CASE-GEMA-V-OPENAI` | GEMA v. OpenAI (LG München I) | `knowledge/legal/CASE-GEMA-V-OPENAI.md` |
+| `TOPIC-AI-MUSIC-COPYRIGHT` | Music Copyright and Generative AI | `knowledge/legal/TOPIC-AI-MUSIC-COPYRIGHT.md` |
+| `CASE-SONY-V-ANTHROPIC` | Sony Music Publishing (US) LLC v. Anthro | `knowledge/legal/CASE-SONY-V-ANTHROPIC.md` |
+| `STAT-DMCA-512` | 17 U.S.C. § 512 | `knowledge/legal/STAT-DMCA-512.md` |
+| `CASE-GOOGLE-V-ORACLE` | Google LLC v. Oracle America, Inc. | `knowledge/legal/CASE-GOOGLE-V-ORACLE.md` |
+| `CASE-KNESCHKE-V-LAION` | Kneschke v. LAION e.V. | `knowledge/legal/CASE-KNESCHKE-V-LAION.md` |
+| `STAT-IEEPA` | International Emergency Economic Powers  | `knowledge/legal/STAT-IEEPA.md` |
+| `CASE-WALTERS-V-OPENAI` | Walters v. OpenAI, L.L.C. | `knowledge/legal/CASE-WALTERS-V-OPENAI.md` |
+| `TOPIC-DMCA-TAKEDOWN-RESPONSE` | DMCA Takedown and Counter-Notification | `knowledge/legal/TOPIC-DMCA-TAKEDOWN-RESPONSE.md` |
+| `TOPIC-FOURTH-AMENDMENT` | Fourth Amendment | `knowledge/legal/TOPIC-FOURTH-AMENDMENT.md` |
+| `STAT-SECTION-230` | Section 230 (47 U.S.C. § 230) | `knowledge/legal/STAT-SECTION-230.md` |
+| `TOPIC-BRAIN-ROT` | Brain Rot and AI-Generated Meme Characte | `knowledge/legal/TOPIC-BRAIN-ROT.md` |
+| `CASE-UNIVERSAL-V-CORLEY` | Universal City Studios v. Corley | `knowledge/legal/CASE-UNIVERSAL-V-CORLEY.md` |
+| `CASE-LENZ-V-UNIVERSAL` | Lenz v. Universal Music Corp. | `knowledge/legal/CASE-LENZ-V-UNIVERSAL.md` |
+| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | `knowledge/legal/CASE-VAN-BUREN-V-US.md` |
 
 *...and 391 more*
 
@@ -54,7 +54,20 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 Content with `last_verified` dates older than 6 months:
 
-*No stale verifications found.*
+| ID | Title | Last Verified | Days Stale |
+|---|-------|---------------|------------|
+| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 183 |
+| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 183 |
+| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 183 |
+| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 183 |
+| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 181 |
+| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 181 |
+| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 181 |
+| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 181 |
+| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 181 |
+| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 181 |
+| `ORG-SIGNAL` | Signal | 2026-06-19 | 181 |
+| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 181 |
 
 ## Moderator Actions
 
