@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:05:08.997488Z",
+  "generated_at": "2026-12-21T13:49:55.717514Z",
   "summary": {
     "open_prs": 1,
     "ai_prs": 0,
@@ -10,7 +10,7 @@
   },
   "pull_requests": [
     {
-      "number": 176,
+      "number": 177,
       "title": "chore: update moderation and taxonomy reports [automated]",
       "author": "app/github-actions",
       "labels": [],
@@ -18,7 +18,7 @@
         "website"
       ],
       "age_days": 3,
-      "stale_days": 0,
+      "stale_days": 1,
       "is_ai": false,
       "is_draft": false,
       "needs_review": false,
@@ -5470,84 +5470,84 @@
       "id": "PROTOCOL-DNS",
       "title": "Domain Name System",
       "last_verified": "2026-06-17",
-      "days_stale": 183
+      "days_stale": 187
     },
     {
       "path": "knowledge/technical/PROTOCOL-TCP.md",
       "id": "PROTOCOL-TCP",
       "title": "Transmission Control Protocol",
       "last_verified": "2026-06-17",
-      "days_stale": 183
+      "days_stale": 187
     },
     {
       "path": "knowledge/technical/PROTOCOL-TLS-13.md",
       "id": "PROTOCOL-TLS-13",
       "title": "Transport Layer Security 1.3",
       "last_verified": "2026-06-17",
-      "days_stale": 183
+      "days_stale": 187
     },
     {
       "path": "knowledge/technical/TOPIC-KADEMLIA.md",
       "id": "TOPIC-KADEMLIA",
       "title": "Kademlia",
       "last_verified": "2026-06-17",
-      "days_stale": 183
+      "days_stale": 187
     },
     {
       "path": "knowledge/legal/CASE-VAN-BUREN-V-US.md",
       "id": "CASE-VAN-BUREN-V-US",
       "title": "Van Buren v. United States",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/legal/CASE-RENO-V-ACLU.md",
       "id": "CASE-RENO-V-ACLU",
       "title": "Reno v. American Civil Liberties Union",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/legal/TOPIC-SAFE-HARBOR.md",
       "id": "TOPIC-SAFE-HARBOR",
       "title": "Online Service Provider Safe Harbor",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/legal/CASE-PERFECT10-V-CCBILL.md",
       "id": "CASE-PERFECT10-V-CCBILL",
       "title": "Perfect 10, Inc. v. CCBill LLC",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/organizations/ORG-EFF.md",
       "id": "ORG-EFF",
       "title": "Electronic Frontier Foundation",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/organizations/ORG-TOR-PROJECT.md",
       "id": "ORG-TOR-PROJECT",
       "title": "Tor Project",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/organizations/ORG-SIGNAL.md",
       "id": "ORG-SIGNAL",
       "title": "Signal",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     },
     {
       "path": "knowledge/technical/TOPIC-ONION-ROUTING.md",
       "id": "TOPIC-ONION-ROUTING",
       "title": "Onion Routing",
       "last_verified": "2026-06-19",
-      "days_stale": 181
+      "days_stale": 185
     }
   ]
 }

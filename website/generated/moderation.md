@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-12-17 12:05 UTC
+Last updated: 2026-12-21 13:49 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -19,7 +19,7 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | # | Title | Author | Areas | Age | Flags |
 |---|-------|--------|-------|-----|-------|
-| [#176](https://github.com/itsmeront/open-internet-reference/pull/176) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 3d | — |
+| [#177](https://github.com/itsmeront/open-internet-reference/pull/177) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 3d | — |
 
 ## Draft Content Needing Attention
 
@@ -56,18 +56,18 @@ Content with `last_verified` dates older than 6 months:
 
 | ID | Title | Last Verified | Days Stale |
 |---|-------|---------------|------------|
-| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 183 |
-| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 183 |
-| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 183 |
-| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 183 |
-| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 181 |
-| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 181 |
-| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 181 |
-| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 181 |
-| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 181 |
-| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 181 |
-| `ORG-SIGNAL` | Signal | 2026-06-19 | 181 |
-| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 181 |
+| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 187 |
+| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 187 |
+| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 187 |
+| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 187 |
+| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 185 |
+| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 185 |
+| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 185 |
+| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 185 |
+| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 185 |
+| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 185 |
+| `ORG-SIGNAL` | Signal | 2026-06-19 | 185 |
+| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 185 |
 
 ## Moderator Actions
 
