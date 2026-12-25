@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-21T13:49:55.717514Z",
+  "generated_at": "2026-12-25T12:50:31.176416Z",
   "summary": {
     "open_prs": 1,
     "ai_prs": 0,
     "stale_prs": 0,
     "draft_content": 411,
     "needs_sources": 0,
-    "stale_verifications": 12
+    "stale_verifications": 35
   },
   "pull_requests": [
     {
-      "number": 177,
+      "number": 178,
       "title": "chore: update moderation and taxonomy reports [automated]",
       "author": "app/github-actions",
       "labels": [],
       "areas": [
         "website"
       ],
-      "age_days": 3,
-      "stale_days": 1,
+      "age_days": 2,
+      "stale_days": 0,
       "is_ai": false,
       "is_draft": false,
       "needs_review": false,
@@ -5470,84 +5470,245 @@
       "id": "PROTOCOL-DNS",
       "title": "Domain Name System",
       "last_verified": "2026-06-17",
-      "days_stale": 187
+      "days_stale": 191
     },
     {
       "path": "knowledge/technical/PROTOCOL-TCP.md",
       "id": "PROTOCOL-TCP",
       "title": "Transmission Control Protocol",
       "last_verified": "2026-06-17",
-      "days_stale": 187
+      "days_stale": 191
     },
     {
       "path": "knowledge/technical/PROTOCOL-TLS-13.md",
       "id": "PROTOCOL-TLS-13",
       "title": "Transport Layer Security 1.3",
       "last_verified": "2026-06-17",
-      "days_stale": 187
+      "days_stale": 191
     },
     {
       "path": "knowledge/technical/TOPIC-KADEMLIA.md",
       "id": "TOPIC-KADEMLIA",
       "title": "Kademlia",
       "last_verified": "2026-06-17",
-      "days_stale": 187
+      "days_stale": 191
     },
     {
       "path": "knowledge/legal/CASE-VAN-BUREN-V-US.md",
       "id": "CASE-VAN-BUREN-V-US",
       "title": "Van Buren v. United States",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/legal/CASE-RENO-V-ACLU.md",
       "id": "CASE-RENO-V-ACLU",
       "title": "Reno v. American Civil Liberties Union",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/legal/TOPIC-SAFE-HARBOR.md",
       "id": "TOPIC-SAFE-HARBOR",
       "title": "Online Service Provider Safe Harbor",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/legal/CASE-PERFECT10-V-CCBILL.md",
       "id": "CASE-PERFECT10-V-CCBILL",
       "title": "Perfect 10, Inc. v. CCBill LLC",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/organizations/ORG-EFF.md",
       "id": "ORG-EFF",
       "title": "Electronic Frontier Foundation",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/organizations/ORG-TOR-PROJECT.md",
       "id": "ORG-TOR-PROJECT",
       "title": "Tor Project",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/organizations/ORG-SIGNAL.md",
       "id": "ORG-SIGNAL",
       "title": "Signal",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
     },
     {
       "path": "knowledge/technical/TOPIC-ONION-ROUTING.md",
       "id": "TOPIC-ONION-ROUTING",
       "title": "Onion Routing",
       "last_verified": "2026-06-19",
-      "days_stale": 185
+      "days_stale": 189
+    },
+    {
+      "path": "knowledge/legal/CASE-JUNGER-V-DALEY.md",
+      "id": "CASE-JUNGER-V-DALEY",
+      "title": "Junger v. Daley",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/legal/CASE-GOOGLE-V-ORACLE.md",
+      "id": "CASE-GOOGLE-V-ORACLE",
+      "title": "Google LLC v. Oracle America, Inc.",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/legal/STAT-SECTION-230.md",
+      "id": "STAT-SECTION-230",
+      "title": "Section 230 (47 U.S.C. \u00a7 230)",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/legal/CASE-UNIVERSAL-V-CORLEY.md",
+      "id": "CASE-UNIVERSAL-V-CORLEY",
+      "title": "Universal City Studios v. Corley",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/legal/STAT-CFAA-1030.md",
+      "id": "STAT-CFAA-1030",
+      "title": "Computer Fraud and Abuse Act (18 U.S.C. \u00a7 1030)",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/legal/CASE-BERNSTEIN-V-DOJ.md",
+      "id": "CASE-BERNSTEIN-V-DOJ",
+      "title": "Bernstein v. United States Department of Justice",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-COOLEY.md",
+      "id": "ORG-COOLEY",
+      "title": "Cooley",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-INSTITUTE-FOR-JUSTICE.md",
+      "id": "ORG-INSTITUTE-FOR-JUSTICE",
+      "title": "Institute for Justice",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-WILSON-SONSINI.md",
+      "id": "ORG-WILSON-SONSINI",
+      "title": "Wilson Sonsini Goodrich & Rosati",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-PERKINS-COIE.md",
+      "id": "ORG-PERKINS-COIE",
+      "title": "Perkins Coie",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-FSF.md",
+      "id": "ORG-FSF",
+      "title": "Free Software Foundation",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/organizations/ORG-OSI.md",
+      "id": "ORG-OSI",
+      "title": "Open Source Initiative",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-MITCH-STOLTZ.md",
+      "id": "PERSON-MITCH-STOLTZ",
+      "title": "Mitch Stoltz",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-JENNIFER-GRANICK.md",
+      "id": "PERSON-JENNIFER-GRANICK",
+      "title": "Jennifer Granick",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-LAUREN-WEINSTEIN.md",
+      "id": "PERSON-LAUREN-WEINSTEIN",
+      "title": "Lauren Weinstein",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-BRUCE-SCHNEIER.md",
+      "id": "PERSON-BRUCE-SCHNEIER",
+      "title": "Bruce Schneier",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-KIT-WALSH.md",
+      "id": "PERSON-KIT-WALSH",
+      "title": "Kit Walsh",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-RO-KHANNA.md",
+      "id": "PERSON-RO-KHANNA",
+      "title": "Ro Khanna",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-THOMAS-MASSIE.md",
+      "id": "PERSON-THOMAS-MASSIE",
+      "title": "Thomas Massie",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-CORYNNE-MCSHERRY.md",
+      "id": "PERSON-CORYNNE-MCSHERRY",
+      "title": "Corynne McSherry",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-MATT-BLAZE.md",
+      "id": "PERSON-MATT-BLAZE",
+      "title": "Matt Blaze",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-ZOE-LOFGREN.md",
+      "id": "PERSON-ZOE-LOFGREN",
+      "title": "Zoe Lofgren",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
+    },
+    {
+      "path": "knowledge/people/PERSON-LAWRENCE-LESSIG.md",
+      "id": "PERSON-LAWRENCE-LESSIG",
+      "title": "Lawrence Lessig",
+      "last_verified": "2026-06-25",
+      "days_stale": 183
     }
   ]
 }
