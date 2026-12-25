@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-12-21 13:49 UTC
+Last updated: 2026-12-25 12:50 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -13,13 +13,13 @@ This page surfaces pending contributions, draft content, and items needing edito
 | Stale PRs (>7 days no activity) | 0 |
 | Draft content items | 411 |
 | Items needing sources | 0 |
-| Stale verifications (>6 months) | 12 |
+| Stale verifications (>6 months) | 35 |
 
 ## Pull Requests Pending Review
 
 | # | Title | Author | Areas | Age | Flags |
 |---|-------|--------|-------|-----|-------|
-| [#177](https://github.com/itsmeront/open-internet-reference/pull/177) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 3d | — |
+| [#178](https://github.com/itsmeront/open-internet-reference/pull/178) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 2d | — |
 
 ## Draft Content Needing Attention
 
@@ -56,18 +56,23 @@ Content with `last_verified` dates older than 6 months:
 
 | ID | Title | Last Verified | Days Stale |
 |---|-------|---------------|------------|
-| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 187 |
-| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 187 |
-| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 187 |
-| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 187 |
-| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 185 |
-| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 185 |
-| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 185 |
-| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 185 |
-| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 185 |
-| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 185 |
-| `ORG-SIGNAL` | Signal | 2026-06-19 | 185 |
-| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 185 |
+| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 191 |
+| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 191 |
+| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 191 |
+| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 191 |
+| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 189 |
+| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 189 |
+| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 189 |
+| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 189 |
+| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 189 |
+| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 189 |
+| `ORG-SIGNAL` | Signal | 2026-06-19 | 189 |
+| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 189 |
+| `CASE-JUNGER-V-DALEY` | Junger v. Daley | 2026-06-25 | 183 |
+| `CASE-GOOGLE-V-ORACLE` | Google LLC v. Oracle America, Inc. | 2026-06-25 | 183 |
+| `STAT-SECTION-230` | Section 230 (47 U.S.C. § 230) | 2026-06-25 | 183 |
+
+*...and 20 more needing re-verification*
 
 ## Moderator Actions
 
