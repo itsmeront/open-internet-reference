@@ -1,6 +1,6 @@
 # Moderation Queue
 
-Last updated: 2026-12-30 13:24 UTC
+Last updated: 2027-01-02 12:48 UTC
 
 This page surfaces pending contributions, draft content, and items needing editorial attention.
 
@@ -8,16 +8,18 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | Metric | Count |
 |--------|-------|
-| Open PRs awaiting review | 0 |
+| Open PRs awaiting review | 1 |
 | AI-generated PRs | 0 |
 | Stale PRs (>7 days no activity) | 0 |
 | Draft content items | 411 |
 | Items needing sources | 0 |
-| Stale verifications (>6 months) | 35 |
+| Stale verifications (>6 months) | 62 |
 
 ## Pull Requests Pending Review
 
-*No open pull requests. The queue is clear!*
+| # | Title | Author | Areas | Age | Flags |
+|---|-------|--------|-------|-----|-------|
+| [#180](https://github.com/itsmeront/open-internet-reference/pull/180) | chore: update moderation and taxonomy reports [aut | @app/github-actions | website | 1d | — |
 
 ## Draft Content Needing Attention
 
@@ -25,26 +27,26 @@ This page surfaces pending contributions, draft content, and items needing edito
 
 | ID | Title | Path |
 |---|-------|------|
-| `CASE-JUNGER-V-DALEY` | Junger v. Daley | `knowledge/legal/CASE-JUNGER-V-DALEY.md` |
-| `CASE-RAINE-V-OPENAI` | Raine v. OpenAI, Inc. | `knowledge/legal/CASE-RAINE-V-OPENAI.md` |
-| `CASE-NL-V-PERTSEV` | Netherlands v. Pertsev (Tornado Cash) | `knowledge/legal/CASE-NL-V-PERTSEV.md` |
-| `CASE-SPYDER-V-MEMENTUM` | Spyder Games LLC v. Mementum Lab | `knowledge/legal/CASE-SPYDER-V-MEMENTUM.md` |
-| `CASE-IN-RE-CHATGPT-PRODUCT-LIABILITY` | In re ChatGPT Product Liability Cases | `knowledge/legal/CASE-IN-RE-CHATGPT-PRODUCT-LIABILITY.md` |
-| `CASE-GEMA-V-OPENAI` | GEMA v. OpenAI (LG München I) | `knowledge/legal/CASE-GEMA-V-OPENAI.md` |
-| `TOPIC-AI-MUSIC-COPYRIGHT` | Music Copyright and Generative AI | `knowledge/legal/TOPIC-AI-MUSIC-COPYRIGHT.md` |
-| `CASE-SONY-V-ANTHROPIC` | Sony Music Publishing (US) LLC v. Anthro | `knowledge/legal/CASE-SONY-V-ANTHROPIC.md` |
-| `STAT-DMCA-512` | 17 U.S.C. § 512 | `knowledge/legal/STAT-DMCA-512.md` |
-| `CASE-GOOGLE-V-ORACLE` | Google LLC v. Oracle America, Inc. | `knowledge/legal/CASE-GOOGLE-V-ORACLE.md` |
-| `CASE-KNESCHKE-V-LAION` | Kneschke v. LAION e.V. | `knowledge/legal/CASE-KNESCHKE-V-LAION.md` |
-| `STAT-IEEPA` | International Emergency Economic Powers  | `knowledge/legal/STAT-IEEPA.md` |
-| `CASE-WALTERS-V-OPENAI` | Walters v. OpenAI, L.L.C. | `knowledge/legal/CASE-WALTERS-V-OPENAI.md` |
-| `TOPIC-DMCA-TAKEDOWN-RESPONSE` | DMCA Takedown and Counter-Notification | `knowledge/legal/TOPIC-DMCA-TAKEDOWN-RESPONSE.md` |
-| `TOPIC-FOURTH-AMENDMENT` | Fourth Amendment | `knowledge/legal/TOPIC-FOURTH-AMENDMENT.md` |
-| `STAT-SECTION-230` | Section 230 (47 U.S.C. § 230) | `knowledge/legal/STAT-SECTION-230.md` |
-| `TOPIC-BRAIN-ROT` | Brain Rot and AI-Generated Meme Characte | `knowledge/legal/TOPIC-BRAIN-ROT.md` |
-| `CASE-UNIVERSAL-V-CORLEY` | Universal City Studios v. Corley | `knowledge/legal/CASE-UNIVERSAL-V-CORLEY.md` |
-| `CASE-LENZ-V-UNIVERSAL` | Lenz v. Universal Music Corp. | `knowledge/legal/CASE-LENZ-V-UNIVERSAL.md` |
-| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | `knowledge/legal/CASE-VAN-BUREN-V-US.md` |
+| `TECH-GNUNET` | GNUnet | `knowledge/technical/TECH-GNUNET.md` |
+| `TECH-HYPHANET` | Hyphanet (formerly Freenet) | `knowledge/technical/TECH-HYPHANET.md` |
+| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | `knowledge/technical/PROTOCOL-TLS-13.md` |
+| `PROTOCOL-DNS` | Domain Name System | `knowledge/technical/PROTOCOL-DNS.md` |
+| `TECH-TORNADO-CASH` | Tornado Cash (Ethereum Mixer Protocol) | `knowledge/technical/TECH-TORNADO-CASH.md` |
+| `TOPIC-KADEMLIA` | Kademlia | `knowledge/technical/TOPIC-KADEMLIA.md` |
+| `TECH-PGP` | Pretty Good Privacy (PGP) | `knowledge/technical/TECH-PGP.md` |
+| `TECH-GRAPHENEOS` | GrapheneOS | `knowledge/technical/TECH-GRAPHENEOS.md` |
+| `PROTOCOL-TCP` | Transmission Control Protocol | `knowledge/technical/PROTOCOL-TCP.md` |
+| `TOPIC-ONION-ROUTING` | Onion Routing | `knowledge/technical/TOPIC-ONION-ROUTING.md` |
+| `TECH-SAMOURAI-WALLET` | Samourai Wallet | `knowledge/technical/TECH-SAMOURAI-WALLET.md` |
+| `TOPIC-DECENTRALIZED-MODERATION` | Decentralized Moderation in Censorship-R | `knowledge/technical/TOPIC-DECENTRALIZED-MODERATION.md` |
+| `TOPIC-EXAMPLE` | Example Topic | `knowledge/_templates/knowledge-page.md` |
+| `ORG-PUBLIC-KNOWLEDGE` | Public Knowledge | `knowledge/organizations/ORG-PUBLIC-KNOWLEDGE.md` |
+| `ORG-FSF` | Free Software Foundation | `knowledge/organizations/ORG-FSF.md` |
+| `ORG-CONGRESSIONAL-AI-CAUCUS` | Congressional Artificial Intelligence Ca | `knowledge/organizations/ORG-CONGRESSIONAL-AI-CAUCUS.md` |
+| `ORG-AGORA` | Agora (human rights lawyers' group) | `knowledge/organizations/ORG-AGORA.md` |
+| `ORG-SENATE-AI-CAUCUS` | Senate Artificial Intelligence Caucus | `knowledge/organizations/ORG-SENATE-AI-CAUCUS.md` |
+| `ORG-TELEGRAM` | Telegram | `knowledge/organizations/ORG-TELEGRAM.md` |
+| `ORG-WILSON-SONSINI` | Wilson Sonsini Goodrich & Rosati | `knowledge/organizations/ORG-WILSON-SONSINI.md` |
 
 *...and 391 more*
 
@@ -54,23 +56,23 @@ Content with `last_verified` dates older than 6 months:
 
 | ID | Title | Last Verified | Days Stale |
 |---|-------|---------------|------------|
-| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 196 |
-| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 196 |
-| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 196 |
-| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 196 |
-| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 194 |
-| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 194 |
-| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 194 |
-| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 194 |
-| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 194 |
-| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 194 |
-| `ORG-SIGNAL` | Signal | 2026-06-19 | 194 |
-| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 194 |
-| `CASE-JUNGER-V-DALEY` | Junger v. Daley | 2026-06-25 | 188 |
-| `CASE-GOOGLE-V-ORACLE` | Google LLC v. Oracle America, Inc. | 2026-06-25 | 188 |
-| `STAT-SECTION-230` | Section 230 (47 U.S.C. § 230) | 2026-06-25 | 188 |
+| `PROTOCOL-TLS-13` | Transport Layer Security 1.3 | 2026-06-17 | 199 |
+| `PROTOCOL-DNS` | Domain Name System | 2026-06-17 | 199 |
+| `TOPIC-KADEMLIA` | Kademlia | 2026-06-17 | 199 |
+| `PROTOCOL-TCP` | Transmission Control Protocol | 2026-06-17 | 199 |
+| `TOPIC-ONION-ROUTING` | Onion Routing | 2026-06-19 | 197 |
+| `ORG-SIGNAL` | Signal | 2026-06-19 | 197 |
+| `ORG-TOR-PROJECT` | Tor Project | 2026-06-19 | 197 |
+| `ORG-EFF` | Electronic Frontier Foundation | 2026-06-19 | 197 |
+| `CASE-RENO-V-ACLU` | Reno v. American Civil Liberties Union | 2026-06-19 | 197 |
+| `CASE-PERFECT10-V-CCBILL` | Perfect 10, Inc. v. CCBill LLC | 2026-06-19 | 197 |
+| `CASE-VAN-BUREN-V-US` | Van Buren v. United States | 2026-06-19 | 197 |
+| `TOPIC-SAFE-HARBOR` | Online Service Provider Safe Harbor | 2026-06-19 | 197 |
+| `ORG-FSF` | Free Software Foundation | 2026-06-25 | 191 |
+| `ORG-WILSON-SONSINI` | Wilson Sonsini Goodrich & Rosati | 2026-06-25 | 191 |
+| `ORG-OSI` | Open Source Initiative | 2026-06-25 | 191 |
 
-*...and 20 more needing re-verification*
+*...and 47 more needing re-verification*
 
 ## Moderator Actions
 
